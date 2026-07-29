@@ -1,0 +1,13 @@
+===== STUDENT PERFORMANCE REPORT =====
+
+Total Students : 8
+Highest Marks  : 95
+Lowest Marks   : 70
+Average Marks  : 83.75
+
+Department Wise Average
+------------------------
+Department
+BCA      83.400000
+BTech    84.333333
+Name: Marks, dtype: float64
